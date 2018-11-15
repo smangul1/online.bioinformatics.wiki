@@ -1,5 +1,20 @@
 Welcome to the online.bioinformatics wiki!
 
+Bioinformatics Specialization at Coursera:
+https://www.coursera.org/specializations/bioinformatics
+
+Algorithms and Data Structures MicroMaster Program at edX:
+https://www.edx.org/micromasters/ucsandiegox-algorithms-and-data-structures
+ 
+Biology Meets Programming: Bioinformatics for Beginners MOOC at Coursera
+https://www.coursera.org/learn/bioinformatics
+ 
+Introduction to Genomic Data Science adaptive MOOC at edX
+https://www.edx.org/course/introduction-genomic-data-science-uc-san-diegox-cse181-1x
+ 
+Analyze Your Genome! MOOC at edX:
+https://www.edx.org/course/analyze-your-genome
+
 such as gnomAD/exAC [10.1038/nature19057], recount2 [10.1038/nbt.3838], and Expression Atlas [10.1093/nar/gkt1270]—
 
 For example, the Training Infrastructure as a Service (TIaaS) (https://galaxyproject.eu/tiaas) offers opportunities for educational institutions to train researchers basic principles and applications used in bioinformatics using virtual machines (VM) on the Galaxy platform. TIaaS could be supplemented by additional platform-independent modules that would support flexible, remote training of researchers in modern analytical research projects.
