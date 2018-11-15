@@ -1,5 +1,7 @@
 Welcome to the online.bioinformatics wiki!
 
+# bioinformatics-relevant MOOCs
+
 Bioinformatics Specialization at Coursera:
 https://www.coursera.org/specializations/bioinformatics
 
