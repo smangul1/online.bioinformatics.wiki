@@ -1,20 +1,32 @@
-Welcome to the online.bioinformatics wiki!
+# Platform (beta version) to train scientists from developing countries in bioinformatics techniques. 
 
-# bioinformatics-relevant MOOCs
 
-Bioinformatics Specialization at Coursera:
+This platform enables scientists in developing countries to train, research, and make novel scientific discoveries using publicly available “-omics” data. The proposed model is self-sustaining and only relies on the installed capacities and infrastructures available in countries with limited resources. 
+
+
+This platform includes
+* educational materials
+* example bioinformatics code
+* example data sets
+* cloud-based resources (pending approval from Amazon)
+* an interface to access interesting and potentially important data sets 
+
+
+# Bioinformatics-relevant MOOCs
+
+* Bioinformatics Specialization at Coursera:
 https://www.coursera.org/specializations/bioinformatics
 
-Algorithms and Data Structures MicroMaster Program at edX:
+* Algorithms and Data Structures MicroMaster Program at edX:
 https://www.edx.org/micromasters/ucsandiegox-algorithms-and-data-structures
  
-Biology Meets Programming: Bioinformatics for Beginners MOOC at Coursera
+* Biology Meets Programming: Bioinformatics for Beginners MOOC at Coursera
 https://www.coursera.org/learn/bioinformatics
  
-Introduction to Genomic Data Science adaptive MOOC at edX
+* Introduction to Genomic Data Science adaptive MOOC at edX
 https://www.edx.org/course/introduction-genomic-data-science-uc-san-diegox-cse181-1x
  
-Analyze Your Genome! MOOC at edX:
+* Analyze Your Genome! MOOC at edX:
 https://www.edx.org/course/analyze-your-genome
 
 such as gnomAD/exAC [10.1038/nature19057], recount2 [10.1038/nbt.3838], and Expression Atlas [10.1093/nar/gkt1270]—
