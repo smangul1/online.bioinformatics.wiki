@@ -29,32 +29,36 @@ https://www.edx.org/course/introduction-genomic-data-science-uc-san-diegox-cse18
 * Analyze Your Genome! MOOC at edX:
 https://www.edx.org/course/analyze-your-genome
 
-such as gnomAD/exAC [10.1038/nature19057], recount2 [10.1038/nbt.3838], and Expression Atlas [10.1093/nar/gkt1270]—
+# Examples of available computational resourses 
 
-For example, the Training Infrastructure as a Service (TIaaS) (https://galaxyproject.eu/tiaas) offers opportunities for educational institutions to train researchers basic principles and applications used in bioinformatics using virtual machines (VM) on the Galaxy platform. TIaaS could be supplemented by additional platform-independent modules that would support flexible, remote training of researchers in modern analytical research projects.
-We recently proposed a training model to engage undergraduate, graduate students, and researchers in genomics research, which can be coupled with a model allowing us to teach first-time learnings how to use the UNIX command-line to analyze genomics data. Video tutorials and workshop materials are freely available via GitHub (https://github.com/QCB-Collaboratory/W1.UNIX.command.line/wiki). The Collaboratory, hosted by the Institute for Quantitative and Computational Biosciences at UCLA, has developed 20 three-day online workshops covering the major domains of modern “-omics” technologies (https://qcb.ucla.edu/collaboratory/workshops/). Evidence-based assessments demonstrate that our workshop model provides an effective teaching strategy to rapidly prepare scientists with no prior computational or genomics knowledge for bioinformatics research.
 
-Separately, we have developed an online course ("Algorithms for DNA sequencing", https://www.coursera.org/learn/dna-sequencing) that explains the basic algorithms and data structures used to analyze DNA sequencing and other biosequence data. In addition, we have released a large collection of resources -- including online videos, lecture notes and Jupyter notebooks -- for teaching algorithms and data structures used in Computational Genomics (http://www.langmead-lab.org/teaching-materials/). These have been widely used both in the US and internationally.
+* For example, the Training Infrastructure as a Service (TIaaS) (https://galaxyproject.eu/tiaas) offers opportunities for educational institutions to train researchers basic principles and applications used in bioinformatics using virtual machines (VM) on the Galaxy platform. TIaaS could be supplemented by additional platform-independent modules that would support flexible, remote training of researchers in modern analytical research projects.
 
 
 
-Sandbox
+* We recently proposed a training model to engage undergraduate, graduate students, and researchers in genomics research, which can be coupled with a model allowing us to teach first-time learnings how to use the UNIX command-line to analyze genomics data. Video tutorials and workshop materials are freely available via GitHub (https://github.com/QCB-Collaboratory/W1.UNIX.command.line/wiki). The Collaboratory, hosted by the Institute for Quantitative and Computational Biosciences at UCLA, has developed 20 three-day online workshops covering the major domains of modern “-omics” technologies (https://qcb.ucla.edu/collaboratory/workshops/). Evidence-based assessments demonstrate that our workshop model provides an effective teaching strategy to rapidly prepare scientists with no prior computational or genomics knowledge for bioinformatics research.
+
+* Separately, we have developed an online course ("Algorithms for DNA sequencing", https://www.coursera.org/learn/dna-sequencing) that explains the basic algorithms and data structures used to analyze DNA sequencing and other biosequence data. In addition, we have released a large collection of resources -- including online videos, lecture notes and Jupyter notebooks -- for teaching algorithms and data structures used in Computational Genomics (http://www.langmead-lab.org/teaching-materials/). These have been widely used both in the US and internationally.
 
 
-World Bank Country and Lending Groups
+
+# Sandbox
+
+
+* World Bank Country and Lending Groups
 https://data.oecd.org/natincome/gross-national-income.htm 
 
 
-From Construction Workers to Architects: Developing Scientific Research Capacity in Low-Income Countries
+* From Construction Workers to Architects: Developing Scientific Research Capacity in Low-Income Countries
 https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1000156
-“The best way for wealthy countries to invest in global health is to train young researchers in low-income countries and link them to the global medical, scientific, and public health communities.”
-“The Sustainable Sciences Institute (SSI, http://www.ssilink.org), which we represent, is a non-profit organization based in San Francisco with a 20-year history of building scientific capacity in the developing world.”
-●	“SSI's approach to building scientific capacity is based in part on hands-on, in-country, 1- to 2-week-long workshops that fulfill specific needs expressed by colleagues in developing countries.”
-●	“To achieve long-term success, SSI provides trainees with ongoing technical, scientific, and material support through networking and consulting and material aid programs.”
-●	Note success in Nicaragua:
+* “The best way for wealthy countries to invest in global health is to train young researchers in low-income countries and link them to the global medical, scientific, and public health communities.”
+* “The Sustainable Sciences Institute (SSI, http://www.ssilink.org), which we represent, is a non-profit organization based in San Francisco with a 20-year history of building scientific capacity in the developing world.”
+*	“SSI's approach to building scientific capacity is based in part on hands-on, in-country, 1- to 2-week-long workshops that fulfill specific needs expressed by colleagues in developing countries.”
+*	“To achieve long-term success, SSI provides trainees with ongoing technical, scientific, and material support through networking and consulting and material aid programs.”
+*	Note success in Nicaragua:
 Integration of Information Technologies in Clinical Studies in Nicaragua
 https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0040291 
-●	“This project also led to the implementation of a series of low-cost information and communication technologies to streamline information flow and accessibility, improve the quality of data and quality control procedures, and reduce operational costs.”
+*	“This project also led to the implementation of a series of low-cost information and communication technologies to streamline information flow and accessibility, improve the quality of data and quality control procedures, and reduce operational costs.”
 
 
 The collaborative African genomics network training program: a trainee perspective on training the next generation of African scientists
