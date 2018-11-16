@@ -34,7 +34,7 @@ https://www.edx.org/course/analyze-your-genome
 
 * For example, the Training Infrastructure as a Service (TIaaS) (https://galaxyproject.eu/tiaas) offers opportunities for educational institutions to train researchers basic principles and applications used in bioinformatics using virtual machines (VM) on the Galaxy platform. TIaaS could be supplemented by additional platform-independent modules that would support flexible, remote training of researchers in modern analytical research projects.
 
-
+# Examples of available teaching resourses
 
 * We recently proposed a training model to engage undergraduate, graduate students, and researchers in genomics research, which can be coupled with a model allowing us to teach first-time learnings how to use the UNIX command-line to analyze genomics data. Video tutorials and workshop materials are freely available via GitHub (https://github.com/QCB-Collaboratory/W1.UNIX.command.line/wiki). The Collaboratory, hosted by the Institute for Quantitative and Computational Biosciences at UCLA, has developed 20 three-day online workshops covering the major domains of modern “-omics” technologies (https://qcb.ucla.edu/collaboratory/workshops/). Evidence-based assessments demonstrate that our workshop model provides an effective teaching strategy to rapidly prepare scientists with no prior computational or genomics knowledge for bioinformatics research.
 
