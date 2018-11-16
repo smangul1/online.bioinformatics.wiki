@@ -29,16 +29,17 @@ https://www.edx.org/course/introduction-genomic-data-science-uc-san-diegox-cse18
 * Analyze Your Genome! MOOC at edX:
 https://www.edx.org/course/analyze-your-genome
 
-# Examples of available computational resourses 
+* We recently proposed a training model to engage undergraduate, graduate students, and researchers in genomics research, which can be coupled with a model allowing us to teach first-time learnings how to use the UNIX command-line to analyze genomics data. Video tutorials and workshop materials are freely available via GitHub (https://github.com/QCB-Collaboratory/W1.UNIX.command.line/wiki). The Collaboratory, hosted by the Institute for Quantitative and Computational Biosciences at UCLA, has developed 20 three-day online workshops covering the major domains of modern “-omics” technologies (https://qcb.ucla.edu/collaboratory/workshops/). Evidence-based assessments demonstrate that our workshop model provides an effective teaching strategy to rapidly prepare scientists with no prior computational or genomics knowledge for bioinformatics research.
+
+* Separately, we have developed an online course ("Algorithms for DNA sequencing", https://www.coursera.org/learn/dna-sequencing) that explains the basic algorithms and data structures used to analyze DNA sequencing and other biosequence data. In addition, we have released a large collection of resources -- including online videos, lecture notes and Jupyter notebooks -- for teaching algorithms and data structures used in Computational Genomics (http://www.langmead-lab.org/teaching-materials/). These have been widely used both in the US and internationally.
+
+# Available computational resourses 
 
 
 * For example, the Training Infrastructure as a Service (TIaaS) (https://galaxyproject.eu/tiaas) offers opportunities for educational institutions to train researchers basic principles and applications used in bioinformatics using virtual machines (VM) on the Galaxy platform. TIaaS could be supplemented by additional platform-independent modules that would support flexible, remote training of researchers in modern analytical research projects.
 
-# Examples of available teaching resourses
 
-* We recently proposed a training model to engage undergraduate, graduate students, and researchers in genomics research, which can be coupled with a model allowing us to teach first-time learnings how to use the UNIX command-line to analyze genomics data. Video tutorials and workshop materials are freely available via GitHub (https://github.com/QCB-Collaboratory/W1.UNIX.command.line/wiki). The Collaboratory, hosted by the Institute for Quantitative and Computational Biosciences at UCLA, has developed 20 three-day online workshops covering the major domains of modern “-omics” technologies (https://qcb.ucla.edu/collaboratory/workshops/). Evidence-based assessments demonstrate that our workshop model provides an effective teaching strategy to rapidly prepare scientists with no prior computational or genomics knowledge for bioinformatics research.
 
-* Separately, we have developed an online course ("Algorithms for DNA sequencing", https://www.coursera.org/learn/dna-sequencing) that explains the basic algorithms and data structures used to analyze DNA sequencing and other biosequence data. In addition, we have released a large collection of resources -- including online videos, lecture notes and Jupyter notebooks -- for teaching algorithms and data structures used in Computational Genomics (http://www.langmead-lab.org/teaching-materials/). These have been widely used both in the US and internationally.
 
 
 
