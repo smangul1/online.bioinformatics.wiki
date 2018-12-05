@@ -32,14 +32,15 @@ https://www.edx.org/course/analyze-your-genome
 
 # Example bioinformatics code
 
-# Example of datasets
-# An interface to access interesting and potentially important data sets 
+# Example of interesting and potentially important data sets 
 
 # Available computational resources 
 
 
 The Training Infrastructure as a Service (TIaaS) (https://galaxyproject.eu/tiaas) offers opportunities for educational institutions to train researchers basic principles and applications used in bioinformatics using virtual machines (VM) on the Galaxy platform. TIaaS could be supplemented by additional platform-independent modules that would support flexible, remote training of researchers in modern analytical research projects.
 
+
+# List of important bioinfromtics problems 
 
 We are working to improve the catalog. New resources or paper can be added by Issues interface using this link (use New Issue button): https://github.com/smangul1/online.bioinformatics/issues
 
