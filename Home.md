@@ -12,11 +12,11 @@ This platform includes
 * an interface to access interesting and potentially important data sets 
 
 
-# Educational resourses
+# Educational resources
 
 * UNIX for bioinformatics [url] [NIBLSE Learning Resource][publication]
-* Collection of hands-on workshops in learning data analysis, programming and statistical techniques, which include the analysis of next generation sequence data [[url](https://qcb.ucla.edu/collaboratory/workshops/)]
-* Involve undegraduates in bioinformatics [resourses] [publication]
+* Collection of hands-on workshops in learning data analysis, programming and statistical techniques, which include the analysis of next-generation sequence data [[url](https://qcb.ucla.edu/collaboratory/workshops/)]
+* Involve undergraduates in bioinformatics [[resources](https://smangul1.github.io/undergraduates-in-genomics/)] [publication]
 * Bioinformatics Specialization at Coursera:
 https://www.coursera.org/specializations/bioinformatics
 * Algorithms and Data Structures MicroMaster Program at edX:
@@ -41,5 +41,7 @@ https://www.edx.org/course/analyze-your-genome
 
 
 
+We are working to improve the catalog. New resources or paper can be added by Issues interface using this link (use New Issue button): https://github.com/smangul1/undergraduates-in-genomics/issues
 
+(C) Prepared by Serghei Mangul, Lana Martin,Ben Langmead, Javier Sanchez Galan, Ian Toma, Fereydoun Hormozdiari, Pavel Pevzner, Eleazar Eskin 2018
 
