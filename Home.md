@@ -1,4 +1,4 @@
-# Platform (beta version) to train scientists from developing countries in bioinformatics techniques. 
+# Online resource guide comprised of educational materials, example bioinformatics code, example data sets, cloud-based resources, and an interface to access interesting and potentially important data sets
 
 
 This platform enables scientists in developing countries to train, research, and make novel scientific discoveries using publicly available “-omics” data. The proposed model is self-sustaining and only relies on the installed capacities and infrastructures available in countries with limited resources. 
