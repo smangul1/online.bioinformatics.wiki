@@ -1,4 +1,6 @@
-# Online resource guide comprised of educational materials, example bioinformatics code, example data sets, cloud-based resources, and an interface to access interesting and potentially important data sets
+# Bioinformatics starting guide 
+
+We have prepared a catalogue of resources explaining how to  start research in bioinformatics. It includes educational materials, example bioinformatics code, example data sets, cloud-based resources, and an interface to access interesting and potentially important data sets
 
 
 This platform enables scientists in developing countries to train, research, and make novel scientific discoveries using publicly available “-omics” data. The proposed model is self-sustaining and only relies on the installed capacities and infrastructures available in countries with limited resources. 
@@ -12,7 +14,7 @@ This platform includes
 * an interface to access interesting and potentially important data sets 
 
 
-# Bioinformatics-relevant MOOCs
+# Platforms for virtual training of bioinformaticians
 
 * Bioinformatics Specialization at Coursera:
 https://www.coursera.org/specializations/bioinformatics
