@@ -7,7 +7,7 @@ We have prepared a catalog of resources explaining how to start research in bioi
 This platform includes
 * educational materials
 * example bioinformatics code
-* example data sets
+* example of datasets
 * Available cloud-based resources 
 * an interface to access interesting and potentially important data sets 
 
@@ -30,15 +30,15 @@ https://www.edx.org/course/analyze-your-genome
 * Algorithms for DNA sequencing, https://www.coursera.org/learn/dna-sequencing
 * Algorithms and data structures used in Computational Genomics, http://www.langmead-lab.org/teaching-materials/
 
+# Example bioinformatics code
 
+# Example of datasets
+# An interface to access interesting and potentially important data sets 
 
 # Available computational resources 
 
 
-* For example, the Training Infrastructure as a Service (TIaaS) (https://galaxyproject.eu/tiaas) offers opportunities for educational institutions to train researchers basic principles and applications used in bioinformatics using virtual machines (VM) on the Galaxy platform. TIaaS could be supplemented by additional platform-independent modules that would support flexible, remote training of researchers in modern analytical research projects.
-
-
-
+The Training Infrastructure as a Service (TIaaS) (https://galaxyproject.eu/tiaas) offers opportunities for educational institutions to train researchers basic principles and applications used in bioinformatics using virtual machines (VM) on the Galaxy platform. TIaaS could be supplemented by additional platform-independent modules that would support flexible, remote training of researchers in modern analytical research projects.
 
 
 We are working to improve the catalog. New resources or paper can be added by Issues interface using this link (use New Issue button): https://github.com/smangul1/online.bioinformatics/issues
