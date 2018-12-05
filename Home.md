@@ -41,7 +41,7 @@ https://www.edx.org/course/analyze-your-genome
 
 
 
-We are working to improve the catalog. New resources or paper can be added by Issues interface using this link (use New Issue button): https://github.com/smangul1/undergraduates-in-genomics/issues
+We are working to improve the catalog. New resources or paper can be added by Issues interface using this link (use New Issue button): https://github.com/smangul1/online.bioinformatics/issues
 
 (C) Prepared by Serghei Mangul, Lana Martin,Ben Langmead, Javier Sanchez Galan, Ian Toma, Fereydoun Hormozdiari, Pavel Pevzner, Eleazar Eskin 2018
 
