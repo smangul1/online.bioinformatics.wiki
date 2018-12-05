@@ -1,3 +1,5 @@
+![](https://github.com/smangul1/online.bioinformatics/blob/master/bioinformatics.logo.png)
+
 # Bioinformatics: an online resource guide
 
 We have prepared a catalog of resources explaining how to start research in bioinformatics. It includes educational materials, example bioinformatics code, example data sets, cloud-based resources, and an interface to access interesting and potentially important data sets
