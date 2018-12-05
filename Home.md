@@ -14,7 +14,7 @@ This platform includes
 
 # Educational resources
 
-* UNIX for bioinformatics [url] [NIBLSE Learning Resource][publication]
+* UNIX for bioinformatics [[url](https://github.com/QCB-Collaboratory/W1.UNIX.command.line/wiki)] [NIBLSE Learning Resource](https://qubeshub.org/community/groups/ni_unix)[doi:10.1016/j.tibtech.2017.06.007](doi:10.1016/j.tibtech.2017.06.007)
 * Collection of hands-on workshops in learning data analysis, programming and statistical techniques, which include the analysis of next-generation sequence data [[url](https://qcb.ucla.edu/collaboratory/workshops/)]
 * Involve undergraduates in bioinformatics [[resources](https://smangul1.github.io/undergraduates-in-genomics/)] [publication]
 * Bioinformatics Specialization at Coursera:
