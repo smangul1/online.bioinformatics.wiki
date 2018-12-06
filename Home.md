@@ -26,6 +26,10 @@ Example of bionformatics programs and scripts are [here](https://github.com/sman
 
 # Example of interesting and potentially important data sets 
 
+* Metagenomics data across various human tissues [data browser](https://www.hmpdacc.org/resources/data_browser.php)
+* Human WGS and WES sequencing across more then 2000 individuals [data browser](http://www.internationalgenome.org/data/)
+
+
 # Available computational resources 
 
 
