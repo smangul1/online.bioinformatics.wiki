@@ -5,9 +5,11 @@ We have prepared a catalog of resources explaining how to start research in bioi
 
 # Get started 
 
-* Choose intensive tutorials or online class to get background in bioinformatics from the list here
+```
+Choose intensive tutorials or online class to get the background in bioinformatics from the list [here](https://github.com/smangul1/online.bioinformatics/wiki#Educational.resources)
+```
 * Look at the example of bioinformatics code to process the omics data
-* Choose the problem are would like to work on from the list here. Problems are ranked based on the amount of knoledge required to understand the problem from biological or computer scince point of view
+* Choose the problem are would like to work on from the list here. Problems are ranked based on the a amount of knoledge required to unda erstand the problem from biological or computer science point of view
 * Download the publically available omics data. The list of the datasets is provided here 
 * Develope a new method or perfrom novel analysis
 
