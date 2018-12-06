@@ -1,4 +1,4 @@
-## Count number of unique reads in the bam file
+## Count number of reads in the BAM file with multi-mapped reads
 
 ```
 import csv
