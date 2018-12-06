@@ -3,20 +3,9 @@
 We have prepared a catalog of resources explaining how to start research in bioinformatics. It includes educational materials, example bioinformatics code, example data sets, cloud-based resources, and an interface to access interesting and potentially important data sets
 
 
-
-This platform includes
-[Usability](https://github.com/smangul1/online.bioinformatics/wiki/Home/#xxx)
-* educational materials
-* example bioinformatics code
-* example of datasets
-* Available cloud-based resources 
-* an interface to access interesting and potentially important data sets 
-
-
-
 # Educational resources
 
-* UNIX for bioinformatics [[resource](https://github.com/QCB-Collaboratory/W1.UNIX.command.line/wiki)] [[NIBLSE Learning Resource](https://qubeshub.org/community/groups/ni_unix)] [publication](https://www.cell.com/trends/biotechnology/fulltext/S0167-7799(17)30156-7?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS0167779917301567%3Fshowall%3Dtrue)
+* UNIX for bioinformatics [resource](https://github.com/QCB-Collaboratory/W1.UNIX.command.line/wiki) [[NIBLSE](https://qubeshub.org/community/groups/ni_unix)] [publication](https://www.cell.com/trends/biotechnology/fulltext/S0167-7799(17)30156-7?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS0167779917301567%3Fshowall%3Dtrue)
 * Collection of hands-on workshops in learning data analysis, programming and statistical techniques, which include the analysis of next-generation sequence data [[url](https://qcb.ucla.edu/collaboratory/workshops/)]
 * Involve undergraduates in bioinformatics [[resources](https://smangul1.github.io/undergraduates-in-genomics/)] [publication]
 * Bioinformatics Specialization at Coursera:
