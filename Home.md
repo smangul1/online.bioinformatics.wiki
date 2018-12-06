@@ -5,6 +5,7 @@ We have prepared a catalog of resources explaining how to start research in bioi
 
 
 This platform includes
+[Usability](https://github.com/smangul1/online.bioinformatics/wiki/Home/# Educational resources)
 * educational materials
 * example bioinformatics code
 * example of datasets
