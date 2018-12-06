@@ -47,7 +47,7 @@ The Training Infrastructure as a Service (TIaaS) (https://galaxyproject.eu/tiaas
 - A primer for non-bioinformaticians on RNA-Seq analysis. Overview of the current methods and strategies (in preparation)
  
 
-# List of important bioinfromtics problems 
+# List of important bioinformatics problems 
 
 We have classified the bioinformatics problems based on the computational and/or biological knowledge required to understand the problem. The catalog of problems is available here 
 
