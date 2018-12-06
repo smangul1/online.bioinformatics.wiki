@@ -3,7 +3,16 @@
 We have prepared a catalog of resources explaining how to start research in bioinformatics. It includes educational materials, example bioinformatics code, example data sets, cloud-based resources, and an interface to access interesting and potentially important data sets
 
 
-# Educational resources
+# Get started 
+
+* Choose intensive tutorials or online class to get background in bioinformatics from the list here
+* Look at the example of bioinformatics code to process the omics data
+* Choose the problem are would like to work on from the list here. Problems are ranked based on the amount of knoledge required to understand the problem from biological or computer scince point of view
+* Download the publically available omics data. The list of the datasets is provided here 
+* Develope a new method or perfrom novel analysis
+
+  
+# Educational.resources
 
 * [UNIX for bioinformatics (9 hours)](https://github.com/QCB-Collaboratory/W1.UNIX.command.line/wiki) [NIBLSE](https://qubeshub.org/community/groups/ni_unix) [publication](https://www.cell.com/trends/biotechnology/fulltext/S0167-7799(17)30156-7?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS0167779917301567%3Fshowall%3Dtrue)
 * Collection of hands-on workshops to learn omics data analysis, programming and statistical techniques (9 hours each) [resource](https://qcb.ucla.edu/collaboratory/workshops/)
@@ -35,7 +44,7 @@ Example of bionformatics programs and scripts are [here](https://github.com/sman
 
 The Training Infrastructure as a Service (TIaaS) (https://galaxyproject.eu/tiaas) offers opportunities for educational institutions to train researchers basic principles and applications used in bioinformatics using virtual machines (VM) on the Galaxy platform. TIaaS could be supplemented by additional platform-independent modules that would support flexible, remote training of researchers in modern analytical research projects.
 
-# List of novice-friendly reviews on bioinformstics 
+# List of novice-friendly reviews or resourses on bioinformstics 
 - A primer for non-bioinformaticians on RNA-Seq analysis. Overview of the current methods and strategies (in preparation)
  
 
