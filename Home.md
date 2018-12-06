@@ -5,11 +5,10 @@ We have prepared a catalog of resources explaining how to start research in bioi
 
 # Educational resources
 
-* UNIX for bioinformatics [resource](https://github.com/QCB-Collaboratory/W1.UNIX.command.line/wiki) [[NIBLSE](https://qubeshub.org/community/groups/ni_unix)] [publication](https://www.cell.com/trends/biotechnology/fulltext/S0167-7799(17)30156-7?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS0167779917301567%3Fshowall%3Dtrue)
-* Collection of hands-on workshops in learning data analysis, programming and statistical techniques, which include the analysis of next-generation sequence data [[url](https://qcb.ucla.edu/collaboratory/workshops/)]
-* Involve undergraduates in bioinformatics [[resources](https://smangul1.github.io/undergraduates-in-genomics/)] [publication]
-* Bioinformatics Specialization at Coursera:
-https://www.coursera.org/specializations/bioinformatics
+* UNIX for bioinformatics [resource](https://github.com/QCB-Collaboratory/W1.UNIX.command.line/wiki) [NIBLSE](https://qubeshub.org/community/groups/ni_unix) [publication](https://www.cell.com/trends/biotechnology/fulltext/S0167-7799(17)30156-7?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS0167779917301567%3Fshowall%3Dtrue)
+* Collection of hands-on workshops to learn omics data analysis, programming and statistical techniques [resource](https://qcb.ucla.edu/collaboratory/workshops/)
+* How to involve undergraduates in bioinformatics research [resource](https://smangul1.github.io/undergraduates-in-genomics/) [publication](https://www.nature.com/articles/nbt.4113.pdf?origin=ppub)
+* Bioinformatics Specialization at Coursera [resource](https://www.coursera.org/specializations/bioinformatics)
 * Algorithms and Data Structures MicroMaster Program at edX:
 https://www.edx.org/micromasters/ucsandiegox-algorithms-and-data-structures
  * Biology Meets Programming: Bioinformatics for Beginners MOOC at Coursera
