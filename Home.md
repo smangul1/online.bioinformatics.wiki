@@ -27,7 +27,7 @@ Example of bionformatics programs and scripts are [here](https://github.com/sman
 # Example of interesting and potentially important data sets 
 
 * Metagenomics data across various human tissues [data browser](https://www.hmpdacc.org/resources/data_browser.php)
-* Human WGS and WES sequencing across more then 2000 individuals [data browser](http://www.internationalgenome.org/data/)
+* Human WGS and WES sequencing across more than 2000 individuals [data browser](http://www.internationalgenome.org/data/)
 
 
 # Available computational resources 
@@ -36,11 +36,15 @@ Example of bionformatics programs and scripts are [here](https://github.com/sman
 The Training Infrastructure as a Service (TIaaS) (https://galaxyproject.eu/tiaas) offers opportunities for educational institutions to train researchers basic principles and applications used in bioinformatics using virtual machines (VM) on the Galaxy platform. TIaaS could be supplemented by additional platform-independent modules that would support flexible, remote training of researchers in modern analytical research projects.
 
 # List of novice-friendly reviews on bioinformstics 
+- A primer for non-bioinformaticians on RNA-Seq analysis. Overview of the current methods and strategies (in preparation)
+ 
 
 # List of important bioinfromtics problems 
+
+We have classified the bioinformatics problems based on the computational and/or biological knowledge required to understand the problem. The catalog of problems is available here 
+
 
 We are working to improve the catalog. New resources or paper can be added by Issues interface using this link (use New Issue button): https://github.com/smangul1/online.bioinformatics/issues
 
 (C) Prepared by Serghei Mangul, Lana Martin,Ben Langmead, Javier Sanchez Galan, Ian Toma, Fereydoun Hormozdiari, Pavel Pevzner, Eleazar Eskin 2018
 
-# xxx
