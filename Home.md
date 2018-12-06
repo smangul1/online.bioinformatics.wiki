@@ -39,6 +39,7 @@ https://www.edx.org/course/analyze-your-genome
 
 The Training Infrastructure as a Service (TIaaS) (https://galaxyproject.eu/tiaas) offers opportunities for educational institutions to train researchers basic principles and applications used in bioinformatics using virtual machines (VM) on the Galaxy platform. TIaaS could be supplemented by additional platform-independent modules that would support flexible, remote training of researchers in modern analytical research projects.
 
+# List of novice-friendly reviews on bioinformstics 
 
 # List of important bioinfromtics problems 
 
