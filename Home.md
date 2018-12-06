@@ -5,7 +5,7 @@ We have prepared a catalog of resources explaining how to start research in bioi
 
 
 This platform includes
-[Usability](https://github.com/smangul1/online.bioinformatics/wiki/Home/#Educational resources)
+[Usability](https://github.com/smangul1/online.bioinformatics/wiki/Home/#xxx)
 * educational materials
 * example bioinformatics code
 * example of datasets
@@ -13,6 +13,7 @@ This platform includes
 * an interface to access interesting and potentially important data sets 
 
 
+# xxx
 # Educational resources
 
 * UNIX for bioinformatics [[resource](https://github.com/QCB-Collaboratory/W1.UNIX.command.line/wiki)] [[NIBLSE Learning Resource](https://qubeshub.org/community/groups/ni_unix)] [publication](https://www.cell.com/trends/biotechnology/fulltext/S0167-7799(17)30156-7?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS0167779917301567%3Fshowall%3Dtrue)
