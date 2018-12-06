@@ -2,6 +2,9 @@
 
 Latest benchmarking of metagenomics tools ([https://doi.org/10.1038/nmeth.4458](https://doi.org/10.1038/nmeth.4458))  has shown a lack of bioinformatics methods with a good balance in precision and sensitivity. This is a really important frontier of bioinformatics with the need for improved tools. 
 
+![](https://github.com/smangul1/online.bioinformatics/blob/master/metagenomics.png)
+
+
 # Methods for RNA-Seq analysis
 
 ## RNA Sequencing
