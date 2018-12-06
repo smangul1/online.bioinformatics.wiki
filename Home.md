@@ -13,7 +13,7 @@ This platform includes
 * an interface to access interesting and potentially important data sets 
 
 
-# xxx
+
 # Educational resources
 
 * UNIX for bioinformatics [[resource](https://github.com/QCB-Collaboratory/W1.UNIX.command.line/wiki)] [[NIBLSE Learning Resource](https://qubeshub.org/community/groups/ni_unix)] [publication](https://www.cell.com/trends/biotechnology/fulltext/S0167-7799(17)30156-7?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS0167779917301567%3Fshowall%3Dtrue)
@@ -49,3 +49,4 @@ We are working to improve the catalog. New resources or paper can be added by Is
 
 (C) Prepared by Serghei Mangul, Lana Martin,Ben Langmead, Javier Sanchez Galan, Ian Toma, Fereydoun Hormozdiari, Pavel Pevzner, Eleazar Eskin 2018
 
+# xxx
