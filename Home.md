@@ -22,6 +22,8 @@ https://www.edx.org/course/analyze-your-genome
 
 # Example bioinformatics code
 
+Example of bionformatics programs and scripts are [here](https://github.com/smangul1/online.bioinformatics/wiki/Example-of-bioinformatics-code) 
+
 # Example of interesting and potentially important data sets 
 
 # Available computational resources 
